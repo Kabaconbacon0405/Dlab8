@@ -1,0 +1,36 @@
+# Vivado project directories (one per experiment)
+tricolor_LED/tricolor_LED/
+trafficLight/trafficLight/
+sequence_detector/sequence_detector/
+
+# Generic Vivado / Xilinx artifacts
+*.jou
+*.log
+*.str
+*.backup*
+*.bit
+*.ltx
+*.dcp
+*.rpt
+*.pb
+*.wdb
+*.wcfg.bak
+.Xil/
+xsim.dir/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.gen/
+vivado*.jou
+vivado*.log
+webtalk*.jou
+webtalk*.log
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
